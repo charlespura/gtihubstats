@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:38:23.122Z",
+  "generated_at": "2026-12-03T22:22:51.023Z",
   "pages": {
     "base_url": "https://charlespura.github.io/gtihubstats"
   },
@@ -12,28 +12,28 @@
   },
   "range": {
     "from": "2025-11-30",
-    "to": "2026-12-03"
+    "to": "2026-12-04"
   },
   "contributions": {
-    "total": 3036
+    "total": 3051
   },
   "streaks": {
     "current": {
-      "days": 263,
+      "days": 264,
       "from": "2026-03-15",
-      "to": "2026-12-02"
+      "to": "2026-12-03"
     },
     "longest": {
-      "days": 263,
+      "days": 264,
       "from": "2026-03-15",
-      "to": "2026-12-02"
+      "to": "2026-12-03"
     }
   },
   "milestones": {
-    "current": 263,
+    "current": 264,
     "next": 365,
     "previous": 180,
-    "progress": 0.4486486486486487,
+    "progress": 0.4540540540540541,
     "milestones": [
       7,
       14,
@@ -63,10 +63,6 @@
     "weeks": 16,
     "max": 49,
     "days": [
-      {
-        "date": "2026-08-14",
-        "count": 5
-      },
       {
         "date": "2026-08-15",
         "count": 2
@@ -505,21 +501,25 @@
       },
       {
         "date": "2026-12-02",
-        "count": 10
+        "count": 11
       },
       {
         "date": "2026-12-03",
+        "count": 14
+      },
+      {
+        "date": "2026-12-04",
         "count": 0
       }
     ]
   },
   "languages": [
     {
-      "name": "TypeScript",
+      "name": "JavaScript",
       "repos": 21
     },
     {
-      "name": "JavaScript",
+      "name": "TypeScript",
       "repos": 21
     },
     {
@@ -564,18 +564,18 @@
         "description": ""
       },
       {
+        "name": "gtihubstats",
+        "url": "https://github.com/charlespura/gtihubstats",
+        "stars": 1,
+        "pushed_at": "2026-12-02T18:38:24Z",
+        "description": "Automated GitHub stats generator using GitHub Actions, GitHub API, and GitHub Pages with live SVG dashboards."
+      },
+      {
         "name": "charlespura",
         "url": "https://github.com/charlespura/charlespura",
         "stars": 1,
         "pushed_at": "2026-12-01T21:27:15Z",
         "description": "Config files for my GitHub profile."
-      },
-      {
-        "name": "gtihubstats",
-        "url": "https://github.com/charlespura/gtihubstats",
-        "stars": 1,
-        "pushed_at": "2026-12-01T12:25:53Z",
-        "description": "Automated GitHub stats generator using GitHub Actions, GitHub API, and GitHub Pages with live SVG dashboards."
       },
       {
         "name": "DailyLesson",
@@ -608,6 +608,11 @@
     ],
     "recent": [
       {
+        "name": "gtihubstats",
+        "url": "https://github.com/charlespura/gtihubstats",
+        "pushed_at": "2026-12-02T18:38:24Z"
+      },
+      {
         "name": "DailyLesson",
         "url": "https://github.com/charlespura/DailyLesson",
         "pushed_at": "2026-12-02T06:00:43Z"
@@ -616,11 +621,6 @@
         "name": "charlespura",
         "url": "https://github.com/charlespura/charlespura",
         "pushed_at": "2026-12-01T21:27:15Z"
-      },
-      {
-        "name": "gtihubstats",
-        "url": "https://github.com/charlespura/gtihubstats",
-        "pushed_at": "2026-12-01T12:25:53Z"
       },
       {
         "name": "GoPractice",
