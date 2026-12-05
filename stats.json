@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T11:43:31.810Z",
+  "generated_at": "2026-12-05T04:47:45.360Z",
   "pages": {
     "base_url": "https://charlespura.github.io/gtihubstats"
   },
@@ -7,33 +7,33 @@
     "login": "charlespura",
     "name": "Charles Pura",
     "repos": 97,
-    "followers": 27,
+    "followers": 28,
     "following": 4
   },
   "range": {
     "from": "2025-11-30",
-    "to": "2026-12-04"
+    "to": "2026-12-05"
   },
   "contributions": {
-    "total": 3052
+    "total": 3053
   },
   "streaks": {
     "current": {
-      "days": 264,
+      "days": 265,
       "from": "2026-03-15",
-      "to": "2026-12-03"
+      "to": "2026-12-04"
     },
     "longest": {
-      "days": 264,
+      "days": 265,
       "from": "2026-03-15",
-      "to": "2026-12-03"
+      "to": "2026-12-04"
     }
   },
   "milestones": {
-    "current": 264,
+    "current": 265,
     "next": 365,
     "previous": 180,
-    "progress": 0.4540540540540541,
+    "progress": 0.4594594594594595,
     "milestones": [
       7,
       14,
@@ -63,10 +63,6 @@
     "weeks": 16,
     "max": 49,
     "days": [
-      {
-        "date": "2026-08-15",
-        "count": 2
-      },
       {
         "date": "2026-08-16",
         "count": 1
@@ -509,6 +505,10 @@
       },
       {
         "date": "2026-12-04",
+        "count": 1
+      },
+      {
+        "date": "2026-12-05",
         "count": 0
       }
     ]
@@ -567,7 +567,7 @@
         "name": "gtihubstats",
         "url": "https://github.com/charlespura/gtihubstats",
         "stars": 1,
-        "pushed_at": "2026-12-03T22:22:51Z",
+        "pushed_at": "2026-12-04T11:43:33Z",
         "description": "Automated GitHub stats generator using GitHub Actions, GitHub API, and GitHub Pages with live SVG dashboards."
       },
       {
@@ -610,7 +610,7 @@
       {
         "name": "gtihubstats",
         "url": "https://github.com/charlespura/gtihubstats",
-        "pushed_at": "2026-12-03T22:22:51Z"
+        "pushed_at": "2026-12-04T11:43:33Z"
       },
       {
         "name": "DailyLesson",
