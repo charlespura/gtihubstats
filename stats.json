@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-06T04:22:21.972Z",
+  "generated_at": "2026-12-07T04:44:28.434Z",
   "pages": {
     "base_url": "https://charlespura.github.io/gtihubstats"
   },
   "user": {
     "login": "charlespura",
     "name": "Charles Pura",
-    "repos": 97,
+    "repos": 98,
     "followers": 28,
     "following": 4
   },
   "range": {
     "from": "2025-12-07",
-    "to": "2026-12-06"
+    "to": "2026-12-07"
   },
   "contributions": {
-    "total": 3148
+    "total": 4093
   },
   "streaks": {
     "current": {
-      "days": 266,
+      "days": 268,
       "from": "2026-03-15",
-      "to": "2026-12-05"
+      "to": "2026-12-07"
     },
     "longest": {
-      "days": 266,
+      "days": 268,
       "from": "2026-03-15",
-      "to": "2026-12-05"
+      "to": "2026-12-07"
     }
   },
   "milestones": {
-    "current": 266,
+    "current": 268,
     "next": 365,
     "previous": 180,
-    "progress": 0.4648648648648649,
+    "progress": 0.4756756756756757,
     "milestones": [
       7,
       14,
@@ -51,22 +51,18 @@
   "highlights": {
     "best_day": {
       "date": "2026-12-05",
-      "count": 95
+      "count": 183
     },
     "best_week": {
       "from": "2025-12-25",
       "to": "2025-12-31",
-      "total": 288
+      "total": 420
     }
   },
   "heatmap": {
     "weeks": 16,
-    "max": 95,
+    "max": 183,
     "days": [
-      {
-        "date": "2026-08-17",
-        "count": 4
-      },
       {
         "date": "2026-08-18",
         "count": 2
@@ -349,7 +345,7 @@
       },
       {
         "date": "2026-10-27",
-        "count": 5
+        "count": 6
       },
       {
         "date": "2026-10-28",
@@ -369,7 +365,7 @@
       },
       {
         "date": "2026-11-01",
-        "count": 7
+        "count": 8
       },
       {
         "date": "2026-11-02",
@@ -397,7 +393,7 @@
       },
       {
         "date": "2026-11-08",
-        "count": 7
+        "count": 8
       },
       {
         "date": "2026-11-09",
@@ -405,7 +401,7 @@
       },
       {
         "date": "2026-11-10",
-        "count": 5
+        "count": 6
       },
       {
         "date": "2026-11-11",
@@ -417,7 +413,7 @@
       },
       {
         "date": "2026-11-13",
-        "count": 12
+        "count": 14
       },
       {
         "date": "2026-11-14",
@@ -433,7 +429,7 @@
       },
       {
         "date": "2026-11-17",
-        "count": 6
+        "count": 8
       },
       {
         "date": "2026-11-18",
@@ -461,7 +457,7 @@
       },
       {
         "date": "2026-11-24",
-        "count": 21
+        "count": 39
       },
       {
         "date": "2026-11-25",
@@ -477,27 +473,27 @@
       },
       {
         "date": "2026-11-28",
-        "count": 31
+        "count": 61
       },
       {
         "date": "2026-11-29",
-        "count": 26
+        "count": 51
       },
       {
         "date": "2026-11-30",
-        "count": 49
+        "count": 97
       },
       {
         "date": "2026-12-01",
-        "count": 6
-      },
-      {
-        "date": "2026-12-02",
         "count": 11
       },
       {
-        "date": "2026-12-03",
+        "date": "2026-12-02",
         "count": 15
+      },
+      {
+        "date": "2026-12-03",
+        "count": 21
       },
       {
         "date": "2026-12-04",
@@ -505,11 +501,15 @@
       },
       {
         "date": "2026-12-05",
-        "count": 95
+        "count": 183
       },
       {
         "date": "2026-12-06",
-        "count": 0
+        "count": 19
+      },
+      {
+        "date": "2026-12-07",
+        "count": 15
       }
     ]
   },
@@ -528,7 +528,7 @@
     },
     {
       "name": "PHP",
-      "repos": 9
+      "repos": 10
     },
     {
       "name": "Java",
@@ -564,17 +564,24 @@
         "description": ""
       },
       {
+        "name": "Atiera-Hotel-And-Restaurant",
+        "url": "https://github.com/charlespura/Atiera-Hotel-And-Restaurant",
+        "stars": 1,
+        "pushed_at": "2026-12-07T04:31:36Z",
+        "description": "A comprehensive HR Management System built with PHP, MySQL, Firebase, and Discord integration, featuring attendance tracking, shift scheduling, leave and claims management, timesheets, analytics, QR sign-in, AI chatbot, and role-based access control."
+      },
+      {
         "name": "charlespura",
         "url": "https://github.com/charlespura/charlespura",
         "stars": 1,
-        "pushed_at": "2026-12-05T12:12:10Z",
+        "pushed_at": "2026-12-06T12:09:34Z",
         "description": "Config files for my GitHub profile."
       },
       {
         "name": "gtihubstats",
         "url": "https://github.com/charlespura/gtihubstats",
         "stars": 1,
-        "pushed_at": "2026-12-05T04:47:46Z",
+        "pushed_at": "2026-12-06T04:22:23Z",
         "description": "Automated GitHub stats generator using GitHub Actions, GitHub API, and GitHub Pages with live SVG dashboards."
       },
       {
@@ -597,25 +604,23 @@
         "stars": 0,
         "pushed_at": "2026-11-22T13:52:03Z",
         "description": "Real-time CCTV monitoring dashboard with OpenCV people counting for Tapo / RTSP cameras (Node.js + Python + WebSocket)"
-      },
-      {
-        "name": "buy-then-sell",
-        "url": "https://github.com/charlespura/buy-then-sell",
-        "stars": 0,
-        "pushed_at": "2026-11-22T11:43:18Z",
-        "description": "Bidding marketplace: Laravel REST API + Next.js frontend (rebuilt from a 2024 PHP/MySQL school project)"
       }
     ],
     "recent": [
       {
+        "name": "Atiera-Hotel-And-Restaurant",
+        "url": "https://github.com/charlespura/Atiera-Hotel-And-Restaurant",
+        "pushed_at": "2026-12-07T04:31:36Z"
+      },
+      {
         "name": "charlespura",
         "url": "https://github.com/charlespura/charlespura",
-        "pushed_at": "2026-12-05T12:12:10Z"
+        "pushed_at": "2026-12-06T12:09:34Z"
       },
       {
         "name": "gtihubstats",
         "url": "https://github.com/charlespura/gtihubstats",
-        "pushed_at": "2026-12-05T04:47:46Z"
+        "pushed_at": "2026-12-06T04:22:23Z"
       },
       {
         "name": "DailyLesson",
@@ -631,11 +636,6 @@
         "name": "CCtvmonitoring",
         "url": "https://github.com/charlespura/CCtvmonitoring",
         "pushed_at": "2026-11-22T13:52:03Z"
-      },
-      {
-        "name": "buy-then-sell",
-        "url": "https://github.com/charlespura/buy-then-sell",
-        "pushed_at": "2026-11-22T11:43:18Z"
       }
     ]
   }
